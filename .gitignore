@@ -1,0 +1,14 @@
+# Python virtual env
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML models (optional but recommended)
+*.h5
+*.pt
+*.onnx
+
+# OS junk
+.DS_Store
